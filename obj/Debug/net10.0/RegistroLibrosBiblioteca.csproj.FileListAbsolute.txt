@@ -1,0 +1,14 @@
+C:\Users\User\RegistroLibrosBiblioteca\bin\Debug\net10.0\RegistroLibrosBiblioteca.exe
+C:\Users\User\RegistroLibrosBiblioteca\bin\Debug\net10.0\RegistroLibrosBiblioteca.deps.json
+C:\Users\User\RegistroLibrosBiblioteca\bin\Debug\net10.0\RegistroLibrosBiblioteca.runtimeconfig.json
+C:\Users\User\RegistroLibrosBiblioteca\bin\Debug\net10.0\RegistroLibrosBiblioteca.dll
+C:\Users\User\RegistroLibrosBiblioteca\bin\Debug\net10.0\RegistroLibrosBiblioteca.pdb
+C:\Users\User\RegistroLibrosBiblioteca\obj\Debug\net10.0\RegistroLibrosBiblioteca.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\RegistroLibrosBiblioteca\obj\Debug\net10.0\RegistroLibrosBiblioteca.AssemblyInfoInputs.cache
+C:\Users\User\RegistroLibrosBiblioteca\obj\Debug\net10.0\RegistroLibrosBiblioteca.AssemblyInfo.cs
+C:\Users\User\RegistroLibrosBiblioteca\obj\Debug\net10.0\RegistroLibrosBiblioteca.csproj.CoreCompileInputs.cache
+C:\Users\User\RegistroLibrosBiblioteca\obj\Debug\net10.0\RegistroLibrosBiblioteca.dll
+C:\Users\User\RegistroLibrosBiblioteca\obj\Debug\net10.0\refint\RegistroLibrosBiblioteca.dll
+C:\Users\User\RegistroLibrosBiblioteca\obj\Debug\net10.0\RegistroLibrosBiblioteca.pdb
+C:\Users\User\RegistroLibrosBiblioteca\obj\Debug\net10.0\RegistroLibrosBiblioteca.genruntimeconfig.cache
+C:\Users\User\RegistroLibrosBiblioteca\obj\Debug\net10.0\ref\RegistroLibrosBiblioteca.dll
